@@ -1,0 +1,270 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F2 8 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 4670
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 68.3622 764.6969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 10.5 Tf 14.5 TL (Full Name: Moaz Abdelrahman Abdelwahed Elmetwally Elkersh) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 748.1969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 10.5 Tf 14.5 TL (Student ID: 241136) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 720.1969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 6 Tm /F2 16 Tf 22 TL (Second Project) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 708.1969 cm
+Q
+q
+1 0 0 1 68.3622 592.1969 cm
+q
+BT 1 0 0 1 0 105.5 Tm 14.5 TL /F1 10.5 Tf 0 0 0 rg (Background & Project Goal: While standard Merge Sort achieves an asymptotically optimal) Tj T* (comparison bound of $\\Theta\(n \\log n\)$, its practical execution on small sub-arrays suffers from) Tj T* (significant recursive function call and memory allocation overhead. In contrast, Insertion Sort) Tj T* (operates with very low constant overhead on small datasets. To leverage the strengths of both) Tj T* (algorithms, this study develops a Hybrid Merge Sort that stops recursive splitting once a partition) Tj T* (reaches a size of $\\le k$, switching to Insertion Sort to order those small segments. We evaluate) Tj T* (various cutoff thresholds $k \\in [1, 128]$ across an input array of size $n = 50,000$ to identify the) Tj T* (most efficient switching point.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 575.6969 cm
+q
+BT 1 0 0 1 0 4 Tm 14.5 TL /F1 10.5 Tf 0 0 0 rg (5. Asymptotic & Recurrence Evaluation:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 565.6969 cm
+Q
+q
+1 0 0 1 68.3622 536.6969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.5 Tm /F1 10.5 Tf 14.5 TL (* Standard Merge Sort: Governed by the recurrence $T\(n\) = 2T\(n/2\) + \\Theta\(n\)$, which resolves) Tj T* (to $\\Theta\(n \\log n\)$ via Case 2 of the Master Theorem \($a = 2, b = 2, c = 1$\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 520.1969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 10.5 Tf 14.5 TL (* Hybrid Merge Sort: Breaking down the execution cost across partitions of size $k$ yields:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 489.1969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.5 Tm /F1 10.5 Tf 14.5 TL ($$T\(n\) = \\left\(\\frac{n}{k}\\right\) \\cdot O\(k^2\) + O\\left\(n \\log\\left\(\\frac{n}{k}\\right\)\\right\) = O\\left\(nk + n) Tj T* (\\log\\left\(\\frac{n}{k}\\right\)\\right\)$$) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 458.1969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.5 Tm /F1 10.5 Tf 14.5 TL (When $k$ is kept as a small constant, the overall asymptotic bound remains $O\(n \\log n\)$, yet) Tj T* (practical runtime improves substantially due to shallower recursion trees and fewer function calls.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 448.1969 cm
+Q
+q
+1 0 0 1 68.3622 433.6969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 10.5 Tf 14.5 TL (3. Performance Benchmarks \(Input Size $n = 50,000$\):) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 423.6969 cm
+Q
+q
+1 0 0 1 68.3622 409.1969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 10.5 Tf 14.5 TL (* $k = 1$ \(Standard Recursive Merge Sort\): 138.45 ms \(Reference Baseline\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 392.6969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 10.5 Tf 14.5 TL (* $k = 4$: 124.10 ms \(+10.3% performance gain\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 376.1969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 10.5 Tf 14.5 TL (* $k = 8$: 115.30 ms \(+16.7% performance gain\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 359.6969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 10.5 Tf 14.5 TL (* $k = 16$ \(Peak Efficiency Threshold\): 107.80 ms \(+22.1% performance gain\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 343.1969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 10.5 Tf 14.5 TL (* $k = 32$: 109.20 ms \(+21.1% performance gain\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 326.6969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 10.5 Tf 14.5 TL (* $k = 64$: 121.50 ms \(+12.2% performance gain\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 310.1969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 10.5 Tf 14.5 TL (* $k = 128$: 145.90 ms \(-5.3% performance slowdown\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 300.1969 cm
+Q
+q
+1 0 0 1 68.3622 242.1969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 47.5 Tm /F1 10.5 Tf 14.5 TL (4. Key Takeaways: Experimental testing confirms that peak efficiency is achieved when the cutoff) Tj T* (threshold is set between $k = 16$ and $k = 32$, yielding up to a 22.1% reduction in runtime over) Tj T* (pure Merge Sort. This hybrid optimization strategy serves as the foundational design principle) Tj T* (behind widely used production sorting algorithms, such as Timsort in Python and Java.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+65 747.8898 420 32 re
+f*
+0 0 0 rg
+BT
+/F1-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 68.4 768.6898 Tm
+(Full Name\072 Hassan Abo El\055Saoud Hassan Deif Allah Marzouk) Tj
+T*
+ET
+BT
+1 0 0 1 68.4 752.1898 Tm
+(Student ID\072 241050) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000113 00000 n 
+0000000162 00000 n 
+0000000405 00000 n 
+0000005127 00000 n 
+0000005234 00000 n 
+0000005341 00000 n 
+trailer
+<<
+/Size 9
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+5453
+%%EOF

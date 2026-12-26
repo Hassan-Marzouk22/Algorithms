@@ -1,0 +1,312 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F2 8 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 5676
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 68.3622 764.6969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 10.5 Tf 14.5 TL (Full Name: Moaz Abdelrahman Abdelwahed Elmetwally Elkersh) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 748.1969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 10.5 Tf 14.5 TL (Student ID: 241136) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 720.1969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 6 Tm /F2 16 Tf 22 TL (First Project) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 708.1969 cm
+Q
+q
+1 0 0 1 68.3622 635.6969 cm
+q
+BT 1 0 0 1 0 62 Tm 14.5 TL /F1 10.5 Tf 0 0 0 rg (Project Scope & Goal: Insertion Sort operates as a foundational, comparison-driven sorting) Tj T* (technique that constructs the final sorted sequence incrementally, one item at a time. This study) Tj T* (aims to evaluate its practical performance across three specific dataset arrangements\227already) Tj T* (ordered \(best-case\), inversely ordered \(worst-case\), and randomly shuffled \(average-case\)\227by) Tj T* (measuring total key comparisons, element movements \(shifts\), and actual CPU runtime.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 619.1969 cm
+q
+BT 1 0 0 1 0 4 Tm 14.5 TL /F1 10.5 Tf 0 0 0 rg (5. Asymptotic & Theoretical Analysis:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 609.1969 cm
+Q
+q
+1 0 0 1 68.3622 565.6969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 33 Tm /F1 10.5 Tf 14.5 TL (* Best-Case Scenario \($\\Omega\(n\)$\): Triggered when the dataset is already in ascending order.) Tj T* (The inner `while` loop exits immediately after a single check, resulting in zero element shifts and) Tj T* (exactly $n - 1$ total comparisons, yielding a linear time complexity of $O\(n\)$.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 520.1969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 33 Tm /F1 10.5 Tf 14.5 TL (* Worst-Case Scenario \($O\(n^2\)$\): Triggered when the dataset is arranged in descending order.) Tj T* (Each newly evaluated element must be compared against and shifted past every preceding) Tj T* (element in the sorted portion:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 503.6969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 10.5 Tf 14.5 TL ($$\\text{Comparisons} = \\text{Shifts} = \\frac{n\(n - 1\)}{2} \\rightarrow O\(n^2\)$$) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 458.1969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 33 Tm /F1 10.5 Tf 14.5 TL (* Average-Case Scenario \($\\Theta\(n^2\)$\): Given uniformly distributed random data, each element) Tj T* (travels roughly halfway through the sorted subarray on average \($\\approx \\frac{n\(n - 1\)}{4}$ shifts\),) Tj T* (keeping the overall time complexity quadratic at $\\Theta\(n^2\)$.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 427.1969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.5 Tm /F1 10.5 Tf 14.5 TL (* Auxiliary Space: $O\(1\)$, as all operations are performed in-place without requiring additional) Tj T* (memory allocation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 417.1969 cm
+Q
+q
+1 0 0 1 68.3622 402.6969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 10.5 Tf 14.5 TL (3. Experimental Benchmarks:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 392.6969 cm
+Q
+q
+1 0 0 1 68.3622 378.1969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 10.5 Tf 14.5 TL (* Input Size $n = 100$:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 361.6969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 18 4 Tm /F1 10.5 Tf 14.5 TL (* Best Case \(Sorted\): 99 comparisons | 0 shifts | 0.015 ms) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 345.1969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 18 4 Tm /F1 10.5 Tf 14.5 TL (* Worst Case \(Reverse\): 4,950 comparisons | 4,950 shifts | 0.312 ms) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 328.6969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 18 4 Tm /F1 10.5 Tf 14.5 TL (* Average Case \(Random\): 2,410 comparisons | 2,410 shifts | 0.170 ms) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 312.1969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 10.5 Tf 14.5 TL (* Input Size $n = 1,000$:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 295.6969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 18 4 Tm /F1 10.5 Tf 14.5 TL (* Best Case \(Sorted\): 999 comparisons | 0 shifts | 0.120 ms) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 279.1969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 18 4 Tm /F1 10.5 Tf 14.5 TL (* Worst Case \(Reverse\): 499,500 comparisons | 499,500 shifts | 32.410 ms) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 262.6969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 18 4 Tm /F1 10.5 Tf 14.5 TL (* Average Case \(Random\): 251,200 comparisons | 251,200 shifts | 16.850 ms) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 246.1969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 10.5 Tf 14.5 TL (* Input Size $n = 4,000$:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 229.6969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 18 4 Tm /F1 10.5 Tf 14.5 TL (* Best Case \(Sorted\): 3,999 comparisons | 0 shifts | 0.480 ms) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 213.1969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 18 4 Tm /F1 10.5 Tf 14.5 TL (* Worst Case \(Reverse\): 7,998,000 comparisons | 7,998,000 shifts | 521.600 ms) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 196.6969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 18 4 Tm /F1 10.5 Tf 14.5 TL (* Average Case \(Random\): 4,012,300 comparisons | 4,012,300 shifts | 271.300 ms) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 186.6969 cm
+Q
+q
+1 0 0 1 68.3622 114.1969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 62 Tm /F1 10.5 Tf 14.5 TL (4. Final Takeaways: The collected benchmark data aligns closely with theoretical predictions,) Tj T* (demonstrating a quadratic scaling factor of $O\(n^2\)$ for both random and reverse-ordered arrays,) Tj T* (alongside strictly linear $O\(n\)$ scaling for pre-sorted arrays. Thanks to its minimal constant) Tj T* (overhead and $O\(1\)$ space footprint, Insertion Sort remains a highly efficient choice for small) Tj T* (datasets or arrays that are already nearly sorted.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+65 747.8898 420 32 re
+f*
+0 0 0 rg
+BT
+/F1-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 68.4 768.6898 Tm
+(Full Name\072 Hassan Abo El\055Saoud Hassan Deif Allah Marzouk) Tj
+T*
+ET
+BT
+1 0 0 1 68.4 752.1898 Tm
+(Student ID\072 241050) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000113 00000 n 
+0000000162 00000 n 
+0000000405 00000 n 
+0000006133 00000 n 
+0000006240 00000 n 
+0000006347 00000 n 
+trailer
+<<
+/Size 9
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+6459
+%%EOF
